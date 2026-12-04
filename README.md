@@ -12,17 +12,8 @@
 <a href="https://dongyangli.site/files/Dongyang_Li_CV.pdf" target="_blank"><img src="./files/icon/cv.png" height="30px" style="margin-bottom:-3px" alt="CV"></a>
 </h1>
 <p>
-Hi there! I am Dongyang Li (李东洋), a first-year Ph.D. student at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>, advised by <a href="https://life.tsinghua.edu.cn/lifeen/info/1035/1581.htm">Prof. Xiaoxuan Jia</a> and <a href="https://lywang3081.github.io/">Prof. Liyuan Wang</a>. I received my M.S. in Electronic Science and Technology from <a href="https://www.sustech.edu.cn/en/">Southern University of Science and Technology</a> (SUSTech), where I was advised by <a href="https://www.sustech.edu.cn/zh/faculties/liuquanying.html">Prof. Quanying Liu</a> in <a href="https://faculty.sustech.edu.cn/?tagid=liuqy&iscss=1&snapid=1&orderby=date&go=1">NCClab</a>.
+Hi there! I am Dongyang Li (李东洋), a first-year Ph.D. student at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>, advised by <a href="https://life.tsinghua.edu.cn/lifeen/info/1035/1581.htm">Prof. Xiaoxuan Jia</a> and <a href="https://lywang3081.github.io/">Prof. Liyuan Wang</a>. I received my M.S. in Electronic Science and Technology from <a href="https://www.sustech.edu.cn/en/">Southern University of Science and Technology</a> (SUSTech), where I was advised by <a href="https://www.sustech.edu.cn/zh/faculties/liuquanying.html">Prof. Quanying Liu</a> in <a href="https://faculty.sustech.edu.cn/?tagid=liuqy&iscss=1&snapid=1&orderby=date&go=1">NCClab</a>. My research interests are <b>Generative Models</b>, <b>AI4Neuro</b>, <b>NeuroAI</b>, and <b>RSI</b> (recursive self-improvement). More about me on my homepage <a href="https://dongyangli.site/">dongyangli.site</a>; feel free to reach me at <a href="mailto:ldy200016@gmail.com">ldy200016@gmail.com</a>.
 </p>
-
-My research interests are **Generative Models**, **AI4Neuro**, **NeuroAI**, and **RSI** (recursive self-improvement).
-
-## 🏠 About Me
-
-- 🔭 First-year Ph.D. student at [Tsinghua University](https://www.tsinghua.edu.cn/en/); M.S. in Electronic Science and Technology from [SUSTech](https://www.sustech.edu.cn/en/)
-- 🌱 Research: **Generative Models, AI4Neuro, NeuroAI, RSI**
-- 🌐 Homepage: [dongyangli.site](https://dongyangli.site/)
-- 📫 Contact: **ldy200016@gmail.com** (or click the icons above)
 
 ## 📝 First / Co-first Author
 
